@@ -1,0 +1,1051 @@
+@import "tailwindcss";
+
+:root {
+  --background: #ffffff;
+  --foreground: #171717;
+  
+  /* M2P-OIL Brand Colors */
+  --m2p-bright-green: #23FF84;
+  --m2p-bright-green-alt: #23FF81;
+  --m2p-bright-green-light: #23FF83;
+  --m2p-bright-green-lighter: #23FF82;
+  --m2p-bright-green-dark: #23FF7B;
+  --m2p-white: #FFFFFF;
+  --m2p-white-alt: #FEFEFE;
+  --m2p-white-warm: #FFFEFF;
+  --m2p-yellow: #FFFF57;
+  --m2p-pale-green: #B9E0CB;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+  
+  /* M2P-OIL Custom Colors */
+  --color-m2p-green: var(--m2p-bright-green);
+  --color-m2p-green-alt: var(--m2p-bright-green-alt);
+  --color-m2p-green-light: var(--m2p-bright-green-light);
+  --color-m2p-green-lighter: var(--m2p-bright-green-lighter);
+  --color-m2p-green-dark: var(--m2p-bright-green-dark);
+  --color-m2p-white: var(--m2p-white);
+  --color-m2p-white-alt: var(--m2p-white-alt);
+  --color-m2p-white-warm: var(--m2p-white-warm);
+  --color-m2p-yellow: var(--m2p-yellow);
+  --color-m2p-pale-green: var(--m2p-pale-green);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-geist-sans), -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen', 'Ubuntu', 'Cantarell', sans-serif;
+  line-height: 1.6;
+  margin: 0;
+  padding: 0;
+}
+
+/* Smooth animations */
+* {
+  transition: color 0.15s ease, background-color 0.15s ease, border-color 0.15s ease, box-shadow 0.15s ease;
+}
+
+/* Improved focus states for accessibility */
+button:focus,
+a:focus,
+input:focus,
+textarea:focus {
+  outline: 2px solid #23FF84;
+  outline-offset: 2px;
+}
+
+/* Better image rendering */
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+/* Mobile menu styles */
+@media (max-width: 768px) {
+  .mobile-menu {
+    display: none;
+  }
+  
+  .mobile-menu.open {
+    display: block;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    background: white;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+    padding: 1rem;
+  }
+}
+
+/* Gradient animations */
+@keyframes gradient {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+.gradient-animation {
+  background: linear-gradient(-45deg, #23FF84, #23FF81, #23FF83, #23FF7B);
+  background-size: 400% 400%;
+  animation: gradient 15s ease infinite;
+}
+
+/* M2P-OIL Brand Color Classes */
+.text-m2p-green {
+  color: #23FF84;
+}
+
+.bg-m2p-green {
+  background-color: #23FF84;
+}
+
+.border-m2p-green {
+  border-color: #23FF84;
+}
+
+.hover\:text-m2p-green:hover {
+  color: #23FF84;
+}
+
+.hover\:bg-m2p-green:hover {
+  background-color: #23FF84;
+}
+
+.bg-m2p-pale-green {
+  background-color: #B9E0CB;
+}
+
+.text-m2p-yellow {
+  color: #FFFF57;
+}
+
+.bg-m2p-yellow {
+  background-color: #FFFF57;
+}
+
+/* RTL Support for Arabic */
+[dir="rtl"] {
+  text-align: right;
+}
+
+[dir="rtl"] .space-x-4 > * + * {
+  margin-left: 0;
+  margin-right: 1rem;
+}
+
+[dir="rtl"] .space-x-2 > * + * {
+  margin-left: 0;
+  margin-right: 0.5rem;
+}
+
+[dir="rtl"] .ml-4 {
+  margin-left: 0;
+  margin-right: 1rem;
+}
+
+[dir="rtl"] .ml-10 {
+  margin-left: 0;
+  margin-right: 2.5rem;
+}
+
+[dir="rtl"] .mr-4 {
+  margin-right: 0;
+  margin-left: 1rem;
+}
+
+[dir="rtl"] .mr-2 {
+  margin-right: 0;
+  margin-left: 0.5rem;
+}
+
+[dir="rtl"] .pl-4 {
+  padding-left: 0;
+  padding-right: 1rem;
+}
+
+[dir="rtl"] .pr-4 {
+  padding-right: 0;
+  padding-left: 1rem;
+}
+
+[dir="rtl"] .border-l-4 {
+  border-left: none;
+  border-right: 4px solid;
+}
+
+[dir="rtl"] .text-left {
+  text-align: right;
+}
+
+[dir="rtl"] .text-right {
+  text-align: left;
+}
+
+/* Arabic typography improvements */
+[dir="rtl"] {
+  font-family: 'Segoe UI', 'Tahoma', 'Arial', sans-serif;
+  line-height: 1.8;
+  letter-spacing: 0.02em;
+}
+
+[dir="rtl"] h1, [dir="rtl"] h2, [dir="rtl"] h3, [dir="rtl"] h4, [dir="rtl"] h5, [dir="rtl"] h6 {
+  line-height: 1.4;
+  margin-bottom: 1.5rem;
+}
+
+[dir="rtl"] p {
+  margin-bottom: 1.25rem;
+  line-height: 1.8;
+}
+
+/* Better spacing for Arabic content */
+[dir="rtl"] .space-y-4 > * + * {
+  margin-top: 1.5rem;
+}
+
+[dir="rtl"] .space-y-6 > * + * {
+  margin-top: 2rem;
+}
+
+[dir="rtl"] .space-y-8 > * + * {
+  margin-top: 2.5rem;
+}
+
+/* RTL navigation improvements */
+[dir="rtl"] .flex {
+  flex-direction: row-reverse;
+}
+
+[dir="rtl"] .justify-between {
+  flex-direction: row-reverse;
+}
+
+[dir="rtl"] .items-center {
+  align-items: center;
+}
+
+/* RTL grid improvements */
+[dir="rtl"] .grid {
+  direction: rtl;
+}
+
+/* RTL button and link improvements */
+[dir="rtl"] button, [dir="rtl"] a {
+  text-align: center;
+}
+
+/* RTL form improvements */
+[dir="rtl"] input, [dir="rtl"] textarea {
+  text-align: right;
+  direction: rtl;
+}
+
+/* RTL list improvements */
+[dir="rtl"] ul, [dir="rtl"] ol {
+  padding-right: 1.5rem;
+  padding-left: 0;
+}
+
+[dir="rtl"] li {
+  margin-bottom: 0.5rem;
+}
+
+/* RTL card improvements */
+[dir="rtl"] .rounded-lg {
+  text-align: right;
+}
+
+/* RTL statistics card improvements */
+[dir="rtl"] .text-center {
+  text-align: center;
+}
+
+/* RTL contact section improvements */
+[dir="rtl"] .flex.items-start {
+  flex-direction: row-reverse;
+}
+
+[dir="rtl"] .flex.items-start .mr-4 {
+  margin-right: 0;
+  margin-left: 1rem;
+}
+
+/* RTL phone number improvements */
+[dir="rtl"] a[href^="tel:"] {
+  direction: ltr;
+  text-align: left;
+  display: inline-block;
+  unicode-bidi: bidi-override;
+}
+
+/* Enhanced Hero Section Animations - Mobile Optimized */
+@keyframes bounceIn {
+  0% {
+    opacity: 0;
+    transform: scale(0.3) translateY(50px);
+  }
+  50% {
+    opacity: 1;
+    transform: scale(1.05) translateY(-15px);
+  }
+  70% {
+    transform: scale(0.95) translateY(5px);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1) translateY(0);
+  }
+}
+
+/* Mobile-specific reduced motion */
+@media (max-width: 768px) {
+  @keyframes bounceIn {
+    0% {
+      opacity: 0;
+      transform: scale(0.8) translateY(20px);
+    }
+    100% {
+      opacity: 1;
+      transform: scale(1) translateY(0);
+    }
+  }
+}
+
+@keyframes slideInLeft {
+  0% {
+    opacity: 0;
+    transform: translateX(-100px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@keyframes slideInRight {
+  0% {
+    opacity: 0;
+    transform: translateX(100px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+/* Mobile optimized slide animations */
+@media (max-width: 768px) {
+  @keyframes slideInLeft {
+    0% {
+      opacity: 0;
+      transform: translateX(-30px);
+    }
+    100% {
+      opacity: 1;
+      transform: translateX(0);
+    }
+  }
+
+  @keyframes slideInRight {
+    0% {
+      opacity: 0;
+      transform: translateX(30px);
+    }
+    100% {
+      opacity: 1;
+      transform: translateX(0);
+    }
+  }
+
+  @keyframes fadeInUp {
+    from {
+      opacity: 0;
+      transform: translateY(15px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+}
+
+@keyframes glow {
+  0%, 100% {
+    box-shadow: 0 0 20px rgba(35, 255, 132, 0.3);
+  }
+  50% {
+    box-shadow: 0 0 40px rgba(35, 255, 132, 0.6);
+  }
+}
+
+@keyframes textShimmer {
+  0% {
+    background-position: -200% center;
+  }
+  100% {
+    background-position: 200% center;
+  }
+}
+
+.animate-bounce-in {
+  animation: bounceIn 1s ease-out forwards;
+}
+
+.animate-slide-in-left {
+  animation: slideInLeft 0.8s ease-out forwards;
+}
+
+.animate-slide-in-right {
+  animation: slideInRight 0.8s ease-out forwards;
+}
+
+.animate-glow {
+  animation: glow 2s ease-in-out infinite;
+}
+
+.text-shimmer {
+  background: linear-gradient(
+    90deg,
+    transparent,
+    rgba(255, 255, 255, 0.4),
+    transparent
+  );
+  background-size: 200% 100%;
+  animation: textShimmer 2s ease-in-out infinite;
+  background-clip: text;
+  -webkit-background-clip: text;
+}
+
+/* Backdrop blur support */
+.backdrop-blur-lg {
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+}
+
+.backdrop-blur-sm {
+  backdrop-filter: blur(4px);
+  -webkit-backdrop-filter: blur(4px);
+}
+
+/* Glass morphism effect */
+.glass-morphism {
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+/* Scroll indicator animation */
+@keyframes scrollIndicator {
+  0% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+  50% {
+    opacity: 0.5;
+    transform: translateY(10px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-scroll-indicator {
+  animation: scrollIndicator 2s ease-in-out infinite;
+}
+
+/* Enhanced Animations for Services Section */
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes slideIn {
+  from {
+    transform: scaleX(0);
+  }
+  to {
+    transform: scaleX(1);
+  }
+}
+
+@keyframes pulse {
+  0%, 100% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.05);
+  }
+}
+
+@keyframes float {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-10px);
+  }
+}
+
+.animate-fade-in-up {
+  animation: fadeInUp 0.8s ease-out forwards;
+}
+
+.animate-slide-in {
+  animation: slideIn 1s ease-out forwards;
+  transform-origin: left;
+}
+
+.animate-pulse-slow {
+  animation: pulse 2s ease-in-out infinite;
+}
+
+.animate-float {
+  animation: float 3s ease-in-out infinite;
+}
+
+.animation-delay-200 {
+  animation-delay: 0.2s;
+}
+
+.animation-delay-400 {
+  animation-delay: 0.4s;
+}
+
+.animation-delay-600 {
+  animation-delay: 0.6s;
+}
+
+.animation-delay-800 {
+  animation-delay: 0.8s;
+}
+
+.animation-delay-1000 {
+  animation-delay: 1s;
+}
+
+/* Enhanced hover effects for service cards */
+.group:hover .group-hover\:scale-110 {
+  transform: scale(1.1);
+}
+
+/* Smooth transitions for all interactive elements */
+.transition-all {
+  transition: all 0.3s ease;
+}
+
+/* Enhanced shadows */
+.shadow-2xl {
+  box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.25);
+}
+
+/* Background patterns and gradients */
+.bg-gradient-to-br {
+  background: linear-gradient(to bottom right, var(--tw-gradient-stops));
+}
+
+.bg-gradient-to-r {
+  background: linear-gradient(to right, var(--tw-gradient-stops));
+}
+
+.bg-gradient-to-t {
+  background: linear-gradient(to top, var(--tw-gradient-stops));
+}
+
+/* Enhanced button hover effects */
+.hover\:scale-105:hover {
+  transform: scale(1.05);
+}
+
+.hover\:scale-110:hover {
+  transform: scale(1.1);
+}
+
+.hover\:-translate-y-2:hover {
+  transform: translateY(-0.5rem);
+}
+
+/* Advanced group hover effects */
+.group:hover .group-hover\:scale-110 {
+  transform: scale(1.1);
+}
+
+.group:hover .group-hover\:scale-125 {
+  transform: scale(1.25);
+}
+
+.group:hover .group-hover\:rotate-12 {
+  transform: rotate(12deg);
+}
+
+.group:hover .group-hover\:-rotate-2 {
+  transform: rotate(-2deg);
+}
+
+.group:hover .group-hover\:rotate-2 {
+  transform: rotate(2deg);
+}
+
+.group:hover .group-hover\:text-m2p-green {
+  color: #23FF84;
+}
+
+.group:hover .group-hover\:text-gray-800 {
+  color: #1f2937;
+}
+
+.group:hover .group-hover\:text-gray-700 {
+  color: #374151;
+}
+
+.group:hover .group-hover\:shadow-lg {
+  box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+}
+
+/* Shimmer effect for text */
+.text-shimmer {
+  background: linear-gradient(
+    90deg,
+    transparent,
+    rgba(255, 255, 255, 0.4),
+    transparent
+  );
+  background-size: 200% 100%;
+  animation: shimmer 2s ease-in-out infinite;
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+@keyframes shimmer {
+  0% {
+    background-position: -200% center;
+  }
+  100% {
+    background-position: 200% center;
+  }
+}
+
+/* Advanced micro-interactions */
+.hover\:text-m2p-green:hover {
+  color: #23FF84;
+}
+
+.hover\:text-gray-800:hover {
+  color: #1f2937;
+}
+
+.hover\:text-gray-700:hover {
+  color: #374151;
+}
+
+/* Smooth transitions for all interactive elements */
+.transition-all {
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.transition-colors {
+  transition: color 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.transition-transform {
+  transition: transform 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* Enhanced focus states for accessibility */
+.focus\:outline-none:focus {
+  outline: 2px solid transparent;
+  outline-offset: 2px;
+}
+
+.focus\:ring-2:focus {
+  box-shadow: 0 0 0 2px rgba(35, 255, 132, 0.5);
+}
+
+/* Loading states and skeleton animations */
+@keyframes skeleton-loading {
+  0% {
+    background-position: -200px 0;
+  }
+  100% {
+    background-position: calc(200px + 100%) 0;
+  }
+}
+
+.skeleton {
+  background: linear-gradient(90deg, #f0f0f0 25%, #e0e0e0 50%, #f0f0f0 75%);
+  background-size: 200px 100%;
+  animation: skeleton-loading 1.5s infinite;
+}
+
+/* Parallax and scroll-triggered animations */
+.parallax {
+  transform: translateZ(0);
+  will-change: transform;
+}
+
+/* Advanced hover states for cards */
+.card-hover {
+  transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.card-hover:hover {
+  transform: translateY(-8px) scale(1.02);
+  box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.25);
+}
+
+/* Magnetic hover effect */
+.magnetic {
+  transition: transform 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.magnetic:hover {
+  transform: scale(1.05);
+}
+
+/* Glow effects */
+.glow-green {
+  box-shadow: 0 0 20px rgba(35, 255, 132, 0.3);
+}
+
+.glow-green:hover {
+  box-shadow: 0 0 30px rgba(35, 255, 132, 0.6);
+}
+
+/* Staggered animation delays */
+.animation-delay-100 {
+  animation-delay: 0.1s;
+}
+
+.animation-delay-300 {
+  animation-delay: 0.3s;
+}
+
+.animation-delay-500 {
+  animation-delay: 0.5s;
+}
+
+.animation-delay-700 {
+  animation-delay: 0.7s;
+}
+
+.animation-delay-900 {
+  animation-delay: 0.9s;
+}
+
+.animation-delay-1100 {
+  animation-delay: 1.1s;
+}
+
+.animation-delay-1300 {
+  animation-delay: 1.3s;
+}
+
+/* Intersection Observer animations */
+.animate-on-scroll {
+  opacity: 0;
+  transform: translateY(30px);
+  transition: all 0.6s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.animate-on-scroll.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Responsive Animation Performance Optimizations */
+@media (max-width: 768px) {
+  /* Reduce animation complexity on mobile for better performance */
+  .animate-float {
+    animation: float 4s ease-in-out infinite;
+  }
+  
+  .animate-pulse-slow {
+    animation: pulse 3s ease-in-out infinite;
+  }
+  
+  .group:hover .group-hover\:scale-110 {
+    transform: scale(1.05);
+  }
+  
+  .group:hover .group-hover\:rotate-12 {
+    transform: rotate(6deg);
+  }
+  
+  .hover\:scale-110:hover {
+    transform: scale(1.05);
+  }
+  
+  .hover\:-translate-y-2:hover {
+    transform: translateY(-0.25rem);
+  }
+  
+  /* Simplified mobile animations */
+  .mobile-optimized {
+    transition: all 0.2s ease;
+  }
+  
+  /* Reduce background blur on mobile for performance */
+  .backdrop-blur-lg {
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px);
+  }
+}
+
+@media (min-width: 769px) {
+  /* Enhanced desktop animations */
+  .desktop-enhanced {
+    transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+  }
+  
+  .card-hover:hover {
+    transform: translateY(-12px) scale(1.03);
+    box-shadow: 0 30px 60px -12px rgba(0, 0, 0, 0.25);
+  }
+}
+
+/* Performance optimizations for all devices */
+.will-change-transform {
+  will-change: transform;
+}
+
+.will-change-opacity {
+  will-change: opacity;
+}
+
+/* Ensure smooth scrolling on all devices */
+html {
+  scroll-behavior: smooth;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  /* Respect user's motion preferences */
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+/* Color contrast fixes for all sections */
+.text-gray-700 {
+  color: #374151 !important;
+}
+
+.text-gray-600 {
+  color: #4b5563 !important;
+}
+
+.text-gray-900 {
+  color: #111827 !important;
+}
+
+/* Ensure proper contrast in service cards */
+.bg-white .text-gray-700 {
+  color: #374151 !important;
+}
+
+.bg-white .text-gray-600 {
+  color: #4b5563 !important;
+}
+
+.bg-white .text-gray-900 {
+  color: #111827 !important;
+}
+
+/* About section color fixes */
+.bg-gray-50 .text-gray-700 {
+  color: #374151 !important;
+}
+
+.bg-gray-100 .text-gray-900 {
+  color: #111827 !important;
+}
+
+/* Advanced button animations */
+.btn-primary {
+  position: relative;
+  overflow: hidden;
+  background: linear-gradient(135deg, #23FF84, #1a9c5a);
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.btn-primary::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.2), transparent);
+  transition: left 0.5s;
+}
+
+.btn-primary:hover::before {
+  left: 100%;
+}
+
+.btn-primary:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 25px rgba(35, 255, 132, 0.3);
+}
+
+/* Responsive image containers */
+@media (max-width: 768px) {
+  .service-image-container {
+    height: 200px;
+  }
+}
+
+@media (min-width: 769px) and (max-width: 1024px) {
+  .service-image-container {
+    height: 250px;
+  }
+}
+
+@media (min-width: 1025px) {
+  .service-image-container {
+    height: 300px;
+  }
+}
+
+/* Enhanced loading states */
+.loading-skeleton {
+  background: linear-gradient(90deg, #f0f0f0 25%, #e0e0e0 50%, #f0f0f0 75%);
+  background-size: 200% 100%;
+  animation: loading 1.5s infinite;
+}
+
+@keyframes loading {
+  0% {
+    background-position: 200% 0;
+  }
+  100% {
+    background-position: -200% 0;
+  }
+}
+
+/* M2P-OIL Brand Colors */
+:root {
+  --m2p-green: #23FF84;
+  --m2p-green-dark: #1a9c5a;
+  --m2p-pale-green: #B9E0CB;
+  --m2p-green-alt: #23FF81;
+  --m2p-green-light: #23FF83;
+  --m2p-green-lighter: #23FF82;
+  --m2p-white: #FFFFFF;
+  --m2p-white-alt: #FEFEFE;
+  --m2p-white-warm: #FFFEFF;
+  --m2p-yellow: #FFFF57;
+}
+
+/* Fallback styles for hero section visibility */
+.bg-m2p-green {
+  background-color: #23FF84 !important;
+}
+
+.bg-m2p-green-dark {
+  background-color: #1a9c5a !important;
+}
+
+.text-m2p-green {
+  color: #23FF84 !important;
+}
+
+.bg-m2p-pale-green {
+  background-color: #B9E0CB !important;
+}
+
+/* Enhanced Color Contrast and Mobile Optimization */
+.hero-section {
+  background: linear-gradient(135deg, #23FF84 0%, #1a9c5a 50%, #059669 100%) !important;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  position: relative;
+}
+
+/* Ensure proper text contrast on all backgrounds */
+.hero-section .text-white,
+.hero-section h1,
+.hero-section h2,
+.hero-section h3,
+.hero-section p,
+.hero-section span {
+  color: white !important;
+  text-shadow: 0 2px 8px rgba(0, 0, 0, 0.5);
+}
+
+.hero-section .text-white\/90 {
+  color: rgba(255, 255, 255, 0.95) !important;
+  text-shadow: 0 2px 6px rgba(0, 0, 0, 0.4);
+}
+
+.hero-section .text-white\/80 {
+  color: rgba(255, 255, 255, 0.9) !important;
+  text-shadow: 0 1px 4px rgba(0, 0, 0, 0.3);
+}
+
+.hero-section .text-white\/70 {
+  color: rgba(255, 255, 255, 0.85) !important;
+  text-shadow: 0 1px 3px rgba(0, 0, 0, 0.3);
+}
+
+/* Mobile-specific hero optimizations */
+@media (max-width: 768px) {
+  .hero-section {
+    min-height: 100vh;
+    padding: 1rem 0;
+  }
+  
+  .hero-section h1 {
+    font-size: 2.5rem !important;
+    line-height: 1.2 !important;
+    text-shadow: 0 2px 10px rgba(0, 0, 0, 0.6);
+  }
+  
+  .hero-section p {
+    font-size: 1rem !important;
+    text-shadow: 0 1px 6px rgba(0, 0, 0, 0.4);
+  }
+}
+
+/* Desktop-specific hero optimizations */
+@media (min-width: 1024px) {
+  .hero-section h1 {
+    text-shadow: 0 3px 12px rgba(0, 0, 0, 0.4);
+  }
+  
+  .hero-section p {
+    text-shadow: 0 2px 8px rgba(0, 0, 0, 0.3);
+  }
+}

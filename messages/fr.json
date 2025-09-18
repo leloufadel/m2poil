@@ -1,0 +1,175 @@
+{
+  "title": "M2P-OIL SA - Mauritanienne des Produits Pétroliers",
+  "description": "Leader de la distribution de produits pétroliers en Mauritanie. Spécialisée dans le bitume, les carburants et les hydrocarbures avec des stations-service à l'échelle nationale.",
+  
+  "nav": {
+    "about": "À Propos",
+    "services": "Services",
+    "stats": "Chiffres Clés",
+    "contact": "Contact"
+  },
+  
+  "hero": {
+    "title": "M2P-OIL SA",
+    "subtitle": "Mauritanienne des Produits Pétroliers",
+    "description": "Leader de la distribution de produits pétroliers en Mauritanie. Nous assurons l'approvisionnement en hydrocarbures avec excellence et fiabilité.",
+    "badge": "Solutions énergétiques innovantes",
+    "stats": {
+      "storage": "MT Stockage",
+      "experience": "Ans d'expérience", 
+      "quality": "Qualité"
+    },
+    "cta": {
+      "services": "Nos Services",
+      "contact": "Nous Contacter"
+    }
+  },
+  
+  "about": {
+    "title": "Notre Société",
+    "description1": "Poursuivant sa stratégie de diversification, Wafa Holding a créé en 2015 la société Mauritanienne des Produits Pétroliers (M2P-OIL), afin d'assurer l'approvisionnement en produits pétroliers des différents opérateurs économiques : sociétés de travaux publics, de logistique, d'exploitation minière, etc.",
+    "description2": "Nous développons progressivement sur tout le territoire national un réseau de distribution des hydrocarbures, incluant : Gasoil, Pétrole, Fuel, Kérosène, Essence et Bitume.",
+    "objective": {
+      "title": "Objectif",
+      "description": "Le but à moyen terme de M2P-OIL est d'acquérir une part de marché de 50% dans le secteur des produits pétroliers, à l'instar des autres filiales du groupe WAFA HOLDING dans le sucre et le blé. Bien que le développement de M2P-OIL ait été entravé par la pandémie de Covid-19, l'entreprise a réussi à importer 5.000 tonnes métriques en 2022. De plus, avec la perspective d'une amélioration de la situation économique en Mauritanie due aux exportations de gaz dès le début de 2025, on prévoit une croissance moyenne du PIB de 6,2% pour la période 2024-2025."
+    },
+    "keyInfo": {
+      "title": "Informations Clés",
+      "creationDate": "Date de création",
+      "creationValue": "15 septembre 2013",
+      "startDate": "Début d'activité",
+      "startValue": "Novembre 2015",
+      "revenue2024": "Chiffre d'affaires 2024",
+      "revenueValue": "1,417 milliards MRU"
+    }
+  },
+  
+  "organization": {
+    "title": "Organisation",
+    "structure": {
+      "president": "Président Conseil d'Administration",
+      "director": "Directeur Général",
+      "directorOffice": "Cabinet Directeur Général",
+      "secretariat": "Secrétariat du DG",
+      "liaison": "Agent de Liaison",
+      "driver": "Chauffeur",
+      "adminFinance": "Service Administratif & Financier",
+      "adminFinanceManager": "Responsable Administratif & Financier",
+      "treasurer": "Trésorier",
+      "accountant": "Comptable",
+      "hr": "RH",
+      "generalMeans": "Moyens Généraux",
+      "commercialMarketing": "Service Commercial & Marketing",
+      "commercialMarketingManager": "Responsable Commercial & Marketing",
+      "commercialCompanies": "Commerciale Sociétés",
+      "commercialStations": "Commerciale Stations",
+      "technical": "Service Technique",
+      "audit": "Cabinet Contrôle de gestion et Audit",
+      "fiscalAdvisor": "Conseiller Fiscal"
+    }
+  },
+  
+  "services": {
+    "title": "Nos Services",
+    "subtitle": "Découvrez nos services de qualité supérieure pour tous vos besoins énergétiques",
+    "learnMore": "En savoir plus",
+    "storage": {
+      "title": "Stockage",
+      "alt": "Installation de stockage M2P-OIL",
+      "description": "Capacité de stockage de 6 500 MT avec entrepôt sous douane au port de Nouakchott.",
+      "features": {
+        "1": "Terre-plein au port de Nouakchott",
+        "2": "70 conteneurs supplémentaires",
+        "3": "Normes européennes respectées"
+      }
+    },
+    "stations": {
+      "title": "Stations-Services",
+      "alt": "Station-service M2P-OIL",
+      "description": "Réseau national de stations offrant carburant de qualité et service client exceptionnel.",
+      "features": {
+        "1": "Carburant de meilleure qualité",
+        "2": "Normes internationales",
+        "3": "Service client premium"
+      }
+    },
+    "transport": {
+      "title": "Transport",
+      "alt": "Transport M2P-OIL",
+      "description": "Transport sécurisé avec camions citernes spécialisés et homologués ADR.",
+      "features": {
+        "1": "Normes de sécurité mondiales",
+        "2": "Personnel technique qualifié",
+        "3": "Respect environnemental"
+      }
+    }
+  },
+  
+  "stats": {
+    "title": "Chiffres Clés 2025",
+    "storage": "Capacité de stockage",
+    "demand2025": "Demande prévue 2025",
+    "consumption": "Consommation au 31/08/2025",
+    "containers": "Conteneurs",
+    "infrastructure": "Infrastructure de stockage",
+    "description": "M2P-OIL reçoit des bateaux vraquiers et dispose de son propre système de dépotage avec une équipe technique d'une grande expérience."
+  },
+  
+  "contact": {
+    "title": "Contactez-Nous",
+    "info": {
+      "title": "Informations de Contact",
+      "phone": {
+        "title": "Téléphone",
+        "value": "+222 45 25 35 06"
+      },
+      "email": {
+        "title": "Email",
+        "value": "contact@m2p.mr"
+      },
+      "address": {
+        "title": "Adresse",
+        "value": "Ilot D, N°127 B, Avenue Gamal Abdel Nasser\nNouakchott, Mauritanie\nBP 5424"
+      },
+      "legal": {
+        "title": "Informations Légales",
+        "value": "NIF : 00136424\nRC : 77.929"
+      },
+      "maps": "Voir sur Google Maps"
+    },
+    "partnership": {
+      "title": "Partenariat & Opportunités",
+      "description": "Nous sommes toujours à la recherche de nouveaux partenaires pour développer notre réseau et améliorer nos services. Contactez-nous pour explorer les opportunités de collaboration.",
+      "contracts": {
+        "title": "Contrats existants",
+        "description": "Des contrats de fourniture de bitume avec plusieurs sociétés spécialisées dans les travaux routiers. Nous sommes en discussion avec certaines sociétés de construction de route ayant gagné des marchés."
+      },
+      "sectors": {
+        "title": "Secteurs d'activité",
+        "1": "Travaux publics et construction",
+        "2": "Logistique et transport",
+        "3": "Exploitation minière",
+        "4": "Distribution de carburants"
+      }
+    }
+  },
+  
+  "footer": {
+    "description": "Mauritanienne des Produits Pétroliers - Leader de la distribution de produits pétroliers en Mauritanie.",
+    "services": {
+      "title": "Services",
+      "1": "Stockage de bitume",
+      "2": "Stations-services",
+      "3": "Transport spécialisé",
+      "4": "Distribution hydrocarbures"
+    },
+    "products": {
+      "title": "Produits",
+      "1": "Gasoil",
+      "2": "Essence",
+      "3": "Fuel et Pétrole",
+      "4": "Kérosène et Bitume"
+    },
+    "copyright": "© 2025 M2P-OIL SA. Tous droits réservés."
+  }
+}
