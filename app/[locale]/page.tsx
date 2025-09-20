@@ -359,7 +359,7 @@ export default async function Home({ params }: HomeProps) {
               <div className="absolute top-0 left-0 w-32 h-32 bg-gradient-to-br from-m2p-green/5 to-transparent rounded-full -translate-y-16 -translate-x-16 group-hover:scale-150 transition-transform duration-700 rtl:right-0 rtl:left-auto rtl:translate-x-16"></div>
               
               <div className="relative z-10">
-                <div className="flex items-center mb-8 rtl:flex-row-reverse">
+                <div className="flex items-center mb-8 ">
                   <div className="w-16 h-16 bg-gradient-to-br from-m2p-green to-m2p-green-dark rounded-2xl flex items-center justify-center mr-6 rtl:mr-0 rtl:ml-6 group-hover:rotate-12 group-hover:scale-110 transition-all duration-500 shadow-lg">
                     <svg className="w-8 h-8 text-green-900" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4" />
@@ -373,22 +373,22 @@ export default async function Home({ params }: HomeProps) {
                 
                 <div className="space-y-6">
                   {/* Director Level */}
-                  <div className="group/department border-l-4 border-gradient-to-b from-m2p-green to-green-400 pl-6 py-4 hover:bg-gradient-to-r hover:from-m2p-pale-green/20 hover:to-transparent rounded-r-2xl transition-all duration-500 hover:shadow-lg hover:translate-x-2 rtl:border-l-0 rtl:border-r-4 rtl:pr-6 rtl:pl-0 rtl:rounded-r-none rtl:rounded-l-2xl rtl:hover:-translate-x-2 rtl:hover:bg-gradient-to-l">
+                  <div className="group/department border-l-4 border-gradient-to-b from-m2p-green to-green-400 pl-6 py-4 hover:bg-gradient-to-r hover:from-m2p-pale-green/20 hover:to-transparent rounded-r-2xl transition-all duration-500 hover:shadow-lg hover:translate-x-2 rtl:border-l-0 rtl:border-r-4 rtl:pr-3 rtl:pl-0 rtl:rounded-r-none rtl:rounded-l-2xl rtl:hover:-translate-x-2 rtl:hover:bg-gradient-to-l">
                     <h4 className="text-xl font-bold text-m2p-green mb-4 group-hover/department:text-green-800 transition-colors duration-300 rtl:text-2xl rtl:font-black rtl:tracking-wide rtl:text-right">{t('organization.structure.director')}</h4>
                     
                     {/* Director Office */}
                     <div className="ml-4 space-y-3 rtl:mr-4 rtl:ml-0 rtl:text-right">
                       <h5 className="font-semibold text-gray-800 group-hover/department:text-gray-900 transition-colors duration-300 rtl:text-lg rtl:font-bold">{t('organization.structure.directorOffice')}</h5>
                       <ul className="ml-4 space-y-2 text-gray-600 rtl:mr-4 rtl:ml-0">
-                        <li className="flex items-center group/item hover:text-m2p-green transition-colors duration-300 rtl:flex-row-reverse rtl:text-right">
+                        <li className="flex items-center group/item hover:text-m2p-green transition-colors duration-300  rtl:text-right">
                           <div className="w-2 h-2 bg-m2p-green rounded-full mr-3 rtl:mr-0 rtl:ml-3 group-hover/item:scale-125 group-hover/item:bg-green-400 transition-all duration-300"></div>
                           <span className="rtl:text-base">{t('organization.structure.secretariat')}</span>
                         </li>
-                        <li className="flex items-center group/item hover:text-m2p-green transition-colors duration-300 rtl:flex-row-reverse rtl:text-right">
+                        <li className="flex items-center group/item hover:text-m2p-green transition-colors duration-300 rtl:text-right">
                           <div className="w-2 h-2 bg-m2p-green rounded-full mr-3 rtl:mr-0 rtl:ml-3 group-hover/item:scale-125 group-hover/item:bg-green-400 transition-all duration-300"></div>
                           <span className="rtl:text-base">{t('organization.structure.liaison')}</span>
                         </li>
-                        <li className="flex items-center group/item hover:text-m2p-green transition-colors duration-300 rtl:flex-row-reverse rtl:text-right">
+                        <li className="flex items-center group/item hover:text-m2p-green transition-colors duration-300 rtl:text-right">
                           <div className="w-2 h-2 bg-m2p-green rounded-full mr-3 rtl:mr-0 rtl:ml-3 group-hover/item:scale-125 group-hover/item:bg-green-400 transition-all duration-300"></div>
                           <span className="rtl:text-base">{t('organization.structure.driver')}</span>
                         </li>
@@ -400,23 +400,23 @@ export default async function Home({ params }: HomeProps) {
                   <div className="group/department border-l-4 border-gradient-to-b from-m2p-green to-green-400 pl-6 py-4 hover:bg-gradient-to-r hover:from-m2p-pale-green/20 hover:to-transparent rounded-r-2xl transition-all duration-500 hover:shadow-lg hover:translate-x-2 rtl:border-l-0 rtl:border-r-4 rtl:pr-6 rtl:pl-0 rtl:rounded-r-none rtl:rounded-l-2xl rtl:hover:-translate-x-2 rtl:hover:bg-gradient-to-l">
                     <h4 className="text-xl font-bold text-m2p-green mb-4 group-hover/department:text-green-800 transition-colors duration-300 rtl:text-2xl rtl:font-black rtl:tracking-wide rtl:text-right">{t('organization.structure.adminFinance')}</h4>
                     <ul className="ml-4 space-y-2 text-gray-600 rtl:mr-4 rtl:ml-0">
-                      <li className="flex items-center group/item hover:text-m2p-green transition-colors duration-300 rtl:flex-row-reverse rtl:text-right">
+                      <li className="flex items-center group/item hover:text-m2p-green transition-colors duration-300  rtl:text-right">
                         <div className="w-2 h-2 bg-m2p-green rounded-full mr-3 rtl:mr-0 rtl:ml-3 group-hover/item:scale-125 group-hover/item:bg-green-400 transition-all duration-300"></div>
                         <span className="rtl:text-base">{t('organization.structure.adminFinanceManager')}</span>
                       </li>
-                      <li className="flex items-center group/item hover:text-m2p-green transition-colors duration-300 rtl:flex-row-reverse rtl:text-right">
+                      <li className="flex items-center group/item hover:text-m2p-green transition-colors duration-300  rtl:text-right">
                         <div className="w-2 h-2 bg-m2p-green rounded-full mr-3 rtl:mr-0 rtl:ml-3 group-hover/item:scale-125 group-hover/item:bg-green-400 transition-all duration-300"></div>
                         <span className="rtl:text-base">{t('organization.structure.treasurer')}</span>
                       </li>
-                      <li className="flex items-center group/item hover:text-m2p-green transition-colors duration-300 rtl:flex-row-reverse rtl:text-right">
+                      <li className="flex items-center group/item hover:text-m2p-green transition-colors duration-300 rtl:text-right">
                         <div className="w-2 h-2 bg-m2p-green rounded-full mr-3 rtl:mr-0 rtl:ml-3 group-hover/item:scale-125 group-hover/item:bg-green-400 transition-all duration-300"></div>
                         <span className="rtl:text-base">{t('organization.structure.accountant')}</span>
                       </li>
-                      <li className="flex items-center group/item hover:text-m2p-green transition-colors duration-300 rtl:flex-row-reverse rtl:text-right">
+                      <li className="flex items-center group/item hover:text-m2p-green transition-colors duration-300 rtl:text-right">
                         <div className="w-2 h-2 bg-m2p-green rounded-full mr-3 rtl:mr-0 rtl:ml-3 group-hover/item:scale-125 group-hover/item:bg-green-400 transition-all duration-300"></div>
                         <span className="rtl:text-base">{t('organization.structure.hr')}</span>
                       </li>
-                      <li className="flex items-center group/item hover:text-m2p-green transition-colors duration-300 rtl:flex-row-reverse rtl:text-right">
+                      <li className="flex items-center group/item hover:text-m2p-green transition-colors duration-300  rtl:text-right">
                         <div className="w-2 h-2 bg-m2p-green rounded-full mr-3 rtl:mr-0 rtl:ml-3 group-hover/item:scale-125 group-hover/item:bg-green-400 transition-all duration-300"></div>
                         <span className="rtl:text-base">{t('organization.structure.generalMeans')}</span>
                       </li>
@@ -427,15 +427,15 @@ export default async function Home({ params }: HomeProps) {
                   <div className="group/department border-l-4 border-gradient-to-b from-m2p-green to-green-400 pl-6 py-4 hover:bg-gradient-to-r hover:from-m2p-pale-green/20 hover:to-transparent rounded-r-2xl transition-all duration-500 hover:shadow-lg hover:translate-x-2 rtl:border-l-0 rtl:border-r-4 rtl:pr-6 rtl:pl-0 rtl:rounded-r-none rtl:rounded-l-2xl rtl:hover:-translate-x-2 rtl:hover:bg-gradient-to-l">
                     <h4 className="text-xl font-bold text-m2p-green mb-4 group-hover/department:text-green-800 transition-colors duration-300 rtl:text-2xl rtl:font-black rtl:tracking-wide rtl:text-right">{t('organization.structure.commercialMarketing')}</h4>
                     <ul className="ml-4 space-y-2 text-gray-600 rtl:mr-4 rtl:ml-0">
-                      <li className="flex items-center group/item hover:text-m2p-green transition-colors duration-300 rtl:flex-row-reverse rtl:text-right">
+                      <li className="flex items-center group/item hover:text-m2p-green transition-colors duration-300  rtl:text-right">
                         <div className="w-2 h-2 bg-m2p-green rounded-full mr-3 rtl:mr-0 rtl:ml-3 group-hover/item:scale-125 group-hover/item:bg-green-400 transition-all duration-300"></div>
                         <span className="rtl:text-base">{t('organization.structure.commercialMarketingManager')}</span>
                       </li>
-                      <li className="flex items-center group/item hover:text-m2p-green transition-colors duration-300 rtl:flex-row-reverse rtl:text-right">
+                      <li className="flex items-center group/item hover:text-m2p-green transition-colors duration-300  rtl:text-right">
                         <div className="w-2 h-2 bg-m2p-green rounded-full mr-3 rtl:mr-0 rtl:ml-3 group-hover/item:scale-125 group-hover/item:bg-green-400 transition-all duration-300"></div>
                         <span className="rtl:text-base">{t('organization.structure.commercialCompanies')}</span>
                       </li>
-                      <li className="flex items-center group/item hover:text-m2p-green transition-colors duration-300 rtl:flex-row-reverse rtl:text-right">
+                      <li className="flex items-center group/item hover:text-m2p-green transition-colors duration-300  rtl:text-right">
                         <div className="w-2 h-2 bg-m2p-green rounded-full mr-3 rtl:mr-0 rtl:ml-3 group-hover/item:scale-125 group-hover/item:bg-green-400 transition-all duration-300"></div>
                         <span className="rtl:text-base">{t('organization.structure.commercialStations')}</span>
                       </li>
@@ -459,39 +459,7 @@ export default async function Home({ params }: HomeProps) {
               </div>
             </div>
 
-            {/* Company Overview */}
-            {/* <div className="space-y-8">
-              <div className="bg-gradient-to-br from-m2p-green to-m2p-green-dark text-green-900 p-8 rounded-2xl shadow-xl hover:shadow-2xl transition-all duration-500 transform hover:-translate-y-1 group">
-                <div className="flex items-center mb-6">
-                  <div className="w-16 h-16 bg-white/20 backdrop-blur-sm rounded-xl flex items-center justify-center mr-6 group-hover:rotate-12 transition-transform duration-300">
-                    <svg className="w-8 h-8 text-green-900" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4" />
-                    </svg>
-                  </div>
-                  <div>
-                    <h3 className="text-2xl font-bold mb-2">M2P-OIL SA</h3>
-                    <p className="text-green-900/90 text-lg">{t('organization.company.title')}</p>
-                  </div>
-                </div>
-                <p className="text-white/90 leading-relaxed text-lg group-hover:text-white transition-colors duration-300">
-                  {t('organization.company.description')}
-                </p>
-              </div>
-              
-              <div className="bg-white p-8 rounded-2xl shadow-lg hover:shadow-xl transition-all duration-500 transform hover:-translate-y-1 group border border-gray-100">
-                <div className="flex items-center mb-6">
-                  <div className="w-12 h-12 bg-m2p-pale-green rounded-lg flex items-center justify-center mr-4 group-hover:scale-110 transition-transform duration-300">
-                    <svg className="w-6 h-6 text-m2p-green" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M13 7h8m0 0v8m0-8l-8 8-4-4-6 6" />
-                    </svg>
-                  </div>
-                  <h3 className="text-xl font-semibold text-gray-900 group-hover:text-m2p-green transition-colors duration-300">{t('organization.vision.title')}</h3>
-                </div>
-                <p className="text-gray-700 leading-relaxed group-hover:text-gray-800 transition-colors duration-300">
-                  {t('organization.vision.description')}
-                </p>
-              </div>
-            </div> */}
+ 
           <div className="space-y-8">
   {/* Brand / Company Card */}
   <div className="relative overflow-hidden rounded-2xl shadow-xl transition-all duration-500 hover:-translate-y-1 hover:shadow-2xl group">
@@ -503,7 +471,7 @@ export default async function Home({ params }: HomeProps) {
 
     <div className="relative z-10 p-8 bg-white/70 backdrop-blur-sm">
       <div className="flex items-center mb-6">
-        <div className="mr-6 grid h-16 w-16 place-items-center rounded-xl bg-[#6BFFAD] ring-2 ring-[#FFFF57]/50 transition-transform duration-300 group-hover:rotate-6">
+        <div className="mr-6 rtl:ml-6 grid h-16 w-16 place-items-center rounded-xl bg-[#6BFFAD] ring-2 ring-[#FFFF57]/50 transition-transform duration-300 group-hover:rotate-6">
           <svg className="h-8 w-8 text-slate-900" fill="none" stroke="currentColor" viewBox="0 0 24 24">
             <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2}
               d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4" />
@@ -522,7 +490,7 @@ export default async function Home({ params }: HomeProps) {
       {/* tiny brand accent */}
       <div className="mt-6 inline-flex items-center gap-2 rounded-full bg-[#FFFF57] px-3 py-1 text-xs font-semibold text-slate-900">
         <span className="h-1.5 w-1.5 rounded-full bg-slate-900/70"></span>
-        M2P • énergie & fiabilité
+        {t('organization.company.energy_fiability')}       
       </div>
     </div>
   </div>
@@ -530,7 +498,7 @@ export default async function Home({ params }: HomeProps) {
   {/* Vision Card */}
   <div className="rounded-2xl border border-[#6BFFAD] bg-white p-8 shadow-lg transition-all duration-500 hover:-translate-y-1 hover:shadow-xl group">
     <div className="mb-6 flex items-center">
-      <div className="mr-4 grid h-12 w-12 place-items-center rounded-lg bg-[#6BFFAD]/30 ring-1 ring-[#6BFFAD] transition-transform duration-300 group-hover:scale-110">
+      <div className="mr-4 rtl:ml-4 grid h-12 w-12 place-items-center rounded-lg bg-[#6BFFAD]/30 ring-1 ring-[#6BFFAD] transition-transform duration-300 group-hover:scale-110">
         <svg className="h-6 w-6 text-slate-900" fill="none" stroke="currentColor" viewBox="0 0 24 24">
           <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2}
             d="M13 7h8m0 0v8m0-8l-8 8-4-4-6 6" />
@@ -627,7 +595,7 @@ export default async function Home({ params }: HomeProps) {
 
             {/* Stations Service */}
             <div className="group bg-white rounded-2xl shadow-lg overflow-hidden hover:shadow-2xl transition-all duration-500 transform hover:-translate-y-2 animate-fade-in-up animation-delay-200 will-change-transform mobile-optimized desktop-enhanced card-hover">
-              <div className="relative h-72 md:h-80 lg:h-72 xl:h-80 overflow-hidden">
+              <div className="relative  h-72 md:h-80 lg:h-72 xl:h-80 overflow-hidden">
                 <Image
                   src="/images/station.png"
                   alt={t('services.stations.alt')}
@@ -637,32 +605,32 @@ export default async function Home({ params }: HomeProps) {
                 <div className="absolute inset-0 bg-gradient-to-t from-black/50 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
                 <div className="absolute top-4 right-4">
                   <div className="bg-m2p-green text-white px-3 py-1 rounded-full text-sm font-semibold animate-pulse-slow">
-                    National
+                    National 
                   </div>
                 </div>
               </div>
               <div className="p-6 lg:p-8">
-                <div className="flex items-center mb-4">
+                <div className="flex items-center mb-4 rtl:gap-2">
                   <div className="w-12 h-12 bg-m2p-pale-green rounded-lg flex items-center justify-center mr-4 group-hover:rotate-12 transition-transform duration-300">
                     <svg className="w-6 h-6 text-m2p-green" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M13 10V3L4 14h7v7l9-11h-7z" />
                     </svg>
                   </div>
-                  <h3 className="text-2xl font-bold text-gray-900 group-hover:text-m2p-green transition-colors duration-300">{t('services.stations.title')}</h3>
+                  <h3 className="text-2xl font-bold text-gray-900 group-hover:text-m2p-green transition-colors duration-300 rtl:gap-2">{t('services.stations.title')}</h3>
                 </div>
                 <p className="text-gray-700 mb-6 leading-relaxed group-hover:text-gray-800 transition-colors duration-300">
                   {t('services.stations.description')}
                 </p>
                 <div className="space-y-3">
-                  <div className="flex items-center text-gray-600 group-hover:text-gray-700 transition-colors duration-300">
+                  <div className="flex items-center text-gray-600 group-hover:text-gray-700 transition-colors duration-300 rtl:gap-2">
                     <div className="w-2 h-2 bg-m2p-green rounded-full mr-3 group-hover:scale-125 transition-transform duration-300"></div>
                     <span className="text-sm">{t('services.stations.features.1')}</span>
                   </div>
-                  <div className="flex items-center text-gray-600 group-hover:text-gray-700 transition-colors duration-300">
+                  <div className="flex items-center text-gray-600 group-hover:text-gray-700 transition-colors duration-300 rtl:gap-2">
                     <div className="w-2 h-2 bg-m2p-green rounded-full mr-3 group-hover:scale-125 transition-transform duration-300"></div>
                     <span className="text-sm">{t('services.stations.features.2')}</span>
                   </div>
-                  <div className="flex items-center text-gray-600 group-hover:text-gray-700 transition-colors duration-300">
+                  <div className="flex items-center text-gray-600 group-hover:text-gray-700 transition-colors duration-300 rtl:gap-2">
                     <div className="w-2 h-2 bg-m2p-green rounded-full mr-3 group-hover:scale-125 transition-transform duration-300"></div>
                     <span className="text-sm">{t('services.stations.features.3')}</span>
                   </div>
@@ -692,27 +660,27 @@ export default async function Home({ params }: HomeProps) {
                 </div>
               </div>
               <div className="p-6 lg:p-8">
-                <div className="flex items-center mb-4">
+                <div className="flex items-center mb-4 rtl:gap-2  ">
                   <div className="w-12 h-12 bg-m2p-pale-green rounded-lg flex items-center justify-center mr-4 group-hover:rotate-12 transition-transform duration-300">
                     <svg className="w-6 h-6 text-m2p-green" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M8 7h12m0 0l-4-4m4 4l-4 4m0 6H4m0 0l4 4m-4-4l4-4" />
                     </svg>
                   </div>
-                  <h3 className="text-2xl font-bold text-gray-900 group-hover:text-m2p-green transition-colors duration-300">{t('services.transport.title')}</h3>
+                  <h3 className="text-2xl font-bold text-gray-900 group-hover:text-m2p-green transition-colors duration-300 ">{t('services.transport.title')}</h3>
                 </div>
                 <p className="text-gray-700 mb-6 leading-relaxed group-hover:text-gray-800 transition-colors duration-300">
                   {t('services.transport.description')}
                 </p>
                 <div className="space-y-3">
-                  <div className="flex items-center text-gray-600 group-hover:text-gray-700 transition-colors duration-300">
+                  <div className="flex items-center text-gray-600 group-hover:text-gray-700 transition-colors duration-300 rtl:gap-2">
                     <div className="w-2 h-2 bg-m2p-green rounded-full mr-3 group-hover:scale-125 transition-transform duration-300"></div>
                     <span className="text-sm">{t('services.transport.features.1')}</span>
                   </div>
-                  <div className="flex items-center text-gray-600 group-hover:text-gray-700 transition-colors duration-300">
+                  <div className="flex items-center text-gray-600 group-hover:text-gray-700 transition-colors duration-300 rtl:gap-2">
                     <div className="w-2 h-2 bg-m2p-green rounded-full mr-3 group-hover:scale-125 transition-transform duration-300"></div>
                     <span className="text-sm">{t('services.transport.features.2')}</span>
                   </div>
-                  <div className="flex items-center text-gray-600 group-hover:text-gray-700 transition-colors duration-300">
+                  <div className="flex items-center text-gray-600 group-hover:text-gray-700 transition-colors duration-300 rtl:gap-2">
                     <div className="w-2 h-2 bg-m2p-green rounded-full mr-3 group-hover:scale-125 transition-transform duration-300"></div>
                     <span className="text-sm">{t('services.transport.features.3')}</span>
                   </div>
@@ -791,13 +759,13 @@ export default async function Home({ params }: HomeProps) {
               <h3 className="text-2xl font-bold text-gray-900 mb-6">{t('contact.info.title')}</h3>
               <div className="space-y-4">
                 <div className="flex items-start">
-                  <div className="bg-m2p-pale-green p-2 rounded-lg mr-4">
+                  <div className="bg-m2p-pale-green p-2 rounded-lg mr-4 rtl:mr-0 rtl:ml-4">
                     <svg className="w-6 h-6 text-m2p-green" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" />
                       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" />
                     </svg>
                   </div>
-                  <div>
+                  <div className="">
                     <h4 className="font-semibold text-gray-900">{t('contact.info.address.title')}</h4>
                     <p className="text-gray-700">
                       {t('contact.info.address.value')}
@@ -805,7 +773,7 @@ export default async function Home({ params }: HomeProps) {
                   </div>
                 </div>
                 <div className="flex items-start">
-                  <div className="bg-m2p-pale-green p-2 rounded-lg mr-4">
+                  <div className="bg-m2p-pale-green p-2 rounded-lg mr-4 rtl:mr-0 rtl:ml-4">
                     <svg className="w-6 h-6 text-m2p-green" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z" />
                     </svg>
@@ -820,7 +788,7 @@ export default async function Home({ params }: HomeProps) {
                   </div>
                 </div>
                 <div className="flex items-start">
-                  <div className="bg-m2p-pale-green p-2 rounded-lg mr-4">
+                  <div className="bg-m2p-pale-green p-2 rounded-lg mr-4 rtl:mr-0 rtl:ml-4">
                     <svg className="w-6 h-6 text-m2p-green" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M3 8l7.89 4.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
                     </svg>
@@ -835,7 +803,7 @@ export default async function Home({ params }: HomeProps) {
                   </div>
                 </div>
                 <div className="flex items-start">
-                  <div className="bg-m2p-pale-green p-2 rounded-lg mr-4">
+                  <div className="bg-m2p-pale-green p-2 rounded-lg mr-4 rtl:mr-0 rtl:ml-4">
                     <svg className="w-6 h-6 text-m2p-green" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z" />
                     </svg>
