@@ -46,6 +46,15 @@
   
   "organization": {
     "title": "Organization",
+    "subtitle": "Discover our organizational structure and strategic vision",
+    "company": {
+      "title": "Company Profile",
+      "description": "M2P-OIL SA is a subsidiary of Wafa Holding, established in 2015 to ensure reliable supply of petroleum products to various economic operators including public works companies, logistics firms, and mining operations."
+    },
+    "vision": {
+      "title": "Strategic Vision",
+      "description": "Our strategic vision focuses on achieving a 50% market share in the petroleum products sector, following the successful model of other Wafa Holding subsidiaries. With the expected economic growth in Mauritania due to gas exports starting in 2025, we are positioned for significant expansion."
+    },
     "structure": {
       "president": "Board Chairman",
       "director": "General Manager",

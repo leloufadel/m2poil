@@ -233,50 +233,98 @@ export default async function Home({ params }: HomeProps) {
             </div>
           </div>
           
-          <div className="grid lg:grid-cols-2 gap-12 items-center">
+          <div className="grid lg:grid-cols-2 gap-12 items-start">
             <div className="animate-fade-in-up animation-delay-200">
-              <p className="text-lg text-gray-700 mb-6 leading-relaxed hover:text-gray-900 transition-colors duration-300">
-                {t('about.description1')}
-              </p>
-              <p className="text-lg text-gray-700 mb-6 leading-relaxed hover:text-gray-900 transition-colors duration-300">
-                {t('about.description2')}
-              </p>
-              <div className="bg-gradient-to-br from-m2p-pale-green to-green-50 p-8 rounded-2xl shadow-lg hover:shadow-xl transition-all duration-500 transform hover:-translate-y-2 group">
-                <div className="flex items-center mb-4">
-                  <div className="w-12 h-12 bg-m2p-green rounded-lg flex items-center justify-center mr-4 group-hover:rotate-12 transition-transform duration-300">
-                    <svg className="w-6 h-6 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" />
-                    </svg>
-                  </div>
-                  <h3 className="text-xl font-semibold text-green-900 group-hover:text-green-800 transition-colors duration-300">{t('about.objective.title')}</h3>
+              <div className="space-y-8">
+                <div className="group">
+                  <p className="text-lg text-gray-700 mb-6 leading-relaxed hover:text-gray-900 transition-all duration-300 group-hover:translate-x-2 rtl:group-hover:-translate-x-2 rtl:text-right rtl:leading-loose">
+                    {t('about.description1')} 
+                  </p>
+                  <p className="text-lg text-gray-700 mb-6 leading-relaxed hover:text-gray-900 transition-all duration-300 group-hover:translate-x-2 rtl:group-hover:-translate-x-2 rtl:text-right rtl:leading-loose">
+                    {t('about.description2')}
+                  </p>
                 </div>
-                <p className="text-gray-700 leading-relaxed group-hover:text-gray-800 transition-colors duration-300">
-                  {t('about.objective.description')}
-                </p>
+                
+                <div className="bg-gradient-to-br from-m2p-pale-green via-green-50 to-emerald-50 p-8 rounded-3xl shadow-xl hover:shadow-2xl transition-all duration-700 transform hover:-translate-y-3 hover:scale-105 group border border-green-100 rtl:bg-gradient-to-bl">
+                  <div className="flex items-center mb-6 ">
+                    <div className="w-16 h-16 bg-gradient-to-br from-m2p-green to-m2p-green-dark rounded-2xl flex items-center justify-center mr-6 rtl:mr-0 rtl:ml-6 group-hover:rotate-12 group-hover:scale-110 transition-all duration-500 shadow-lg">
+                      <svg className="w-8 h-8 text-green-900" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" />
+                      </svg>
+                    </div>
+                    <div className="rtl:text-right">
+                      <h3 className="text-2xl font-bold text-green-900 group-hover:text-green-800 transition-colors duration-300 rtl:text-3xl rtl:font-black rtl:tracking-wide">{t('about.objective.title')}</h3>
+                      <div className="w-16 h-1 bg-gradient-to-r from-m2p-green to-green-400 rounded-full mt-2 group-hover:w-24 transition-all duration-500 rtl:bg-gradient-to-l rtl:mr-auto rtl:ml-0"></div>
+                    </div>
+                  </div>
+                  <p className="text-gray-700 leading-relaxed text-lg group-hover:text-gray-800 transition-all duration-300 group-hover:translate-y-1 rtl:text-right rtl:leading-loose rtl:text-xl rtl:font-medium">
+                    {t('about.objective.description')}
+                  </p>
+                </div>
               </div>
             </div>
             
-            <div className="bg-gradient-to-br from-gray-50 to-gray-100 p-8 rounded-2xl shadow-lg hover:shadow-xl transition-all duration-500 transform hover:-translate-y-2 group animate-fade-in-up animation-delay-400">
-              <div className="flex items-center mb-6">
-                <div className="w-12 h-12 bg-m2p-green rounded-lg flex items-center justify-center mr-4 group-hover:scale-110 transition-transform duration-300">
-                  <svg className="w-6 h-6 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                    <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
-                  </svg>
-                </div>
-                <h3 className="text-2xl font-bold text-gray-900 group-hover:text-gray-800 transition-colors duration-300">{t('about.keyInfo.title')}</h3>
-              </div>
-              <div className="space-y-6">
-                <div className="group/item border-l-4 border-m2p-green pl-6 py-2 hover:bg-white/50 rounded-r-lg transition-all duration-300">
-                  <p className="text-sm text-gray-600 group-hover/item:text-gray-700 transition-colors duration-300">{t('about.keyInfo.creationDate')}</p>
-                  <p className="font-semibold text-gray-900 group-hover/item:text-m2p-green transition-colors duration-300">{t('about.keyInfo.creationValue')}</p>
-                </div>
-                <div className="group/item border-l-4 border-m2p-green pl-6 py-2 hover:bg-white/50 rounded-r-lg transition-all duration-300">
-                  <p className="text-sm text-gray-600 group-hover/item:text-gray-700 transition-colors duration-300">{t('about.keyInfo.startDate')}</p>
-                  <p className="font-semibold text-gray-900 group-hover/item:text-m2p-green transition-colors duration-300">{t('about.keyInfo.startValue')}</p>
-                </div>
-                <div className="group/item border-l-4 border-m2p-green pl-6 py-2 hover:bg-white/50 rounded-r-lg transition-all duration-300">
-                  <p className="text-sm text-gray-600 group-hover/item:text-gray-700 transition-colors duration-300">{t('about.keyInfo.revenue2024')}</p>
-                  <p className="font-semibold text-gray-900 group-hover/item:text-m2p-green transition-colors duration-300">{t('about.keyInfo.revenueValue')}</p>
+            <div className="animate-fade-in-up animation-delay-400">
+              <div className="bg-gradient-to-br from-white via-gray-50 to-white p-8 rounded-3xl shadow-xl hover:shadow-2xl transition-all duration-700 transform hover:-translate-y-3 hover:scale-105 group border border-gray-100 relative overflow-hidden rtl:bg-gradient-to-bl">
+                {/* Background decoration */}
+                <div className="absolute top-0 right-0 w-32 h-32 bg-gradient-to-br from-m2p-green/5 to-transparent rounded-full -translate-y-16 translate-x-16 group-hover:scale-150 transition-transform duration-700 rtl:left-0 rtl:right-auto rtl:-translate-x-16"></div>
+                
+                <div className="relative z-10">
+                  <div className="flex items-center mb-8 rtl:flex-row-reverse">
+                    <div className="w-16 h-16 bg-gradient-to-br from-m2p-green to-m2p-green-dark rounded-2xl flex items-center justify-center mr-6 rtl:mr-0 rtl:ml-6 group-hover:scale-110 group-hover:rotate-6 transition-all duration-500 shadow-lg">
+                      <svg className="w-8 h-8 text-green-900" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
+                      </svg>
+                    </div>
+                    <div className="rtl:text-right">
+                      <h3 className="text-2xl font-bold text-gray-900 group-hover:text-m2p-green transition-colors duration-300 rtl:text-3xl rtl:font-black rtl:tracking-wide">{t('about.keyInfo.title')}</h3>
+                      <div className="w-16 h-1 bg-gradient-to-r from-m2p-green to-green-400 rounded-full mt-2 group-hover:w-24 transition-all duration-500 rtl:bg-gradient-to-l rtl:mr-auto rtl:ml-0"></div>
+                    </div>
+                  </div>
+                  {/* start section */}
+                  <div className="space-y-6 ">
+                  <div className="group/item border-r-4 border-gradient-to-b from-m2p-green to-green-400 pr-3 py-4 hover:bg-gradient-to-l hover:from-m2p-pale-green/30 hover:to-transparent rounded-l-2xl transition-all duration-500 hover:shadow-lg hover:-translate-x-2">
+  <div className="flex items-center gap-2">
+    {/* Bullet */}
+    <div className="h-3 w-3 rounded-full bg-m2p-green transition-all duration-300 group-hover/item:scale-125 group-hover/item:bg-green-400"></div>
+
+    {/* Text */}
+    <div className="text-right">
+    <p className="text-sm font-medium text-gray-600 group-hover/item:text-gray-700 transition-colors duration-300 rtl:text-base rtl:font-semibold">{t('about.keyInfo.creationDate')}</p>
+    <p className="font-bold text-lg text-gray-900 group-hover/item:text-m2p-green transition-colors duration-300 rtl:text-xl rtl:font-black rtl:tracking-wide">{t('about.keyInfo.creationValue')}</p>
+    </div>
+  </div>
+</div>
+
+                    
+<div className="group/item border-r-4 border-gradient-to-b from-m2p-green to-green-400 pr-3 py-4 hover:bg-gradient-to-l hover:from-m2p-pale-green/30 hover:to-transparent rounded-l-2xl transition-all duration-500 hover:shadow-lg hover:-translate-x-2">
+  <div className="flex items-center gap-2">
+    {/* Bullet */}
+    <div className="h-3 w-3 rounded-full bg-m2p-green transition-all duration-300 group-hover/item:scale-125 group-hover/item:bg-green-400"></div>
+
+    {/* Text */}
+    <div className="text-right">
+    <p className="text-sm font-medium text-gray-600 group-hover/item:text-gray-700 transition-colors duration-300 rtl:text-base rtl:font-semibold">{t('about.keyInfo.startDate')}</p>
+    <p className="font-bold text-lg text-gray-900 group-hover/item:text-m2p-green transition-colors duration-300 rtl:text-xl rtl:font-black rtl:tracking-wide">{t('about.keyInfo.startValue')}</p>
+    </div>
+  </div>
+</div>
+
+                    
+<div className="group/item border-r-4 border-gradient-to-b from-m2p-green to-green-400 pr-3 py-4 hover:bg-gradient-to-l hover:from-m2p-pale-green/30 hover:to-transparent rounded-l-2xl transition-all duration-500 hover:shadow-lg hover:-translate-x-2">
+  <div className="flex items-center gap-2">
+    {/* Bullet */}
+    <div className="h-3 w-3 rounded-full bg-m2p-green transition-all duration-300 group-hover/item:scale-125 group-hover/item:bg-green-400"></div>
+
+    {/* Text */}
+    <div className="text-right">
+    <p className="text-sm font-medium text-gray-600 group-hover/item:text-gray-700 transition-colors duration-300 rtl:text-base rtl:font-semibold">{t('about.keyInfo.revenue2024')}</p>
+    <p className="font-bold text-lg text-gray-900 group-hover/item:text-m2p-green transition-colors duration-300 rtl:text-xl rtl:font-black rtl:tracking-wide">{t('about.keyInfo.revenueValue')}</p>
+    </div>
+  </div>
+</div>
+
+                  </div>
                 </div>
               </div>
             </div>
@@ -285,99 +333,223 @@ export default async function Home({ params }: HomeProps) {
       </section>
 
       {/* Organization Section */}
-      <section id="organization" className="py-20 bg-gray-50">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <section id="organization" className="py-20 bg-gray-50 relative overflow-hidden">
+        {/* Background Pattern */}
+        <div className="absolute inset-0 opacity-5">
+          <div className="absolute inset-0 bg-gradient-to-br from-m2p-green to-m2p-green-dark"></div>
+        </div>
+        
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
           <div className="text-center mb-16">
-            <h2 className="text-3xl md:text-4xl font-bold text-gray-900 mb-4">{t('organization.title')}</h2>
-            <div className="w-24 h-1 bg-m2p-green mx-auto"></div>
+            <div className="inline-block">
+              <h2 className="text-4xl md:text-5xl font-bold text-gray-900 mb-6 animate-fade-in-up rtl:text-5xl rtl:md:text-6xl rtl:font-black rtl:tracking-wider">
+                {t('organization.title')}
+              </h2>
+              <div className="w-24 h-1 bg-gradient-to-r from-m2p-green to-m2p-green-dark mx-auto rounded-full animate-slide-in rtl:w-32"></div>
+            </div>
+            <p className="text-lg text-gray-600 mt-6 max-w-3xl mx-auto animate-fade-in-up animation-delay-200 rtl:text-xl rtl:leading-loose rtl:max-w-4xl rtl:font-medium">
+              {t('organization.subtitle')}
+            </p>
           </div>
           
           <div className="grid lg:grid-cols-2 gap-12">
             {/* Organization Chart */}
-            <div className="bg-white rounded-lg shadow-lg p-8">
-              <h3 className="text-2xl font-bold text-gray-900 mb-6">{t('organization.structure.president')}</h3>
+            <div className="bg-white rounded-3xl shadow-xl p-8 hover:shadow-2xl transition-all duration-500 transform hover:-translate-y-2 group border border-gray-100 relative overflow-hidden">
+              {/* Background decoration */}
+              <div className="absolute top-0 left-0 w-32 h-32 bg-gradient-to-br from-m2p-green/5 to-transparent rounded-full -translate-y-16 -translate-x-16 group-hover:scale-150 transition-transform duration-700 rtl:right-0 rtl:left-auto rtl:translate-x-16"></div>
               
-              <div className="space-y-6">
-                {/* Director Level */}
-                <div className="border-l-4 border-m2p-green pl-4">
-                  <h4 className="text-lg font-semibold text-m2p-green mb-3">{t('organization.structure.director')}</h4>
-                  
-                  {/* Director Office */}
-                  <div className="ml-4 space-y-2">
-                    <h5 className="font-medium text-gray-700">{t('organization.structure.directorOffice')}</h5>
-                    <ul className="ml-4 space-y-1 text-sm text-gray-600">
-                      <li>• {t('organization.structure.secretariat')}</li>
-                      <li>• {t('organization.structure.liaison')}</li>
-                      <li>• {t('organization.structure.driver')}</li>
-                    </ul>
+              <div className="relative z-10">
+                <div className="flex items-center mb-8 rtl:flex-row-reverse">
+                  <div className="w-16 h-16 bg-gradient-to-br from-m2p-green to-m2p-green-dark rounded-2xl flex items-center justify-center mr-6 rtl:mr-0 rtl:ml-6 group-hover:rotate-12 group-hover:scale-110 transition-all duration-500 shadow-lg">
+                    <svg className="w-8 h-8 text-green-900" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4" />
+                    </svg>
+                  </div>
+                  <div className="rtl:text-right">
+                    <h3 className="text-2xl font-bold text-gray-900 group-hover:text-m2p-green transition-colors duration-300 rtl:text-3xl rtl:font-black rtl:tracking-wide">{t('organization.structure.president')}</h3>
+                    <div className="w-16 h-1 bg-gradient-to-r from-m2p-green to-green-400 rounded-full mt-2 group-hover:w-24 transition-all duration-500 rtl:bg-gradient-to-l rtl:mr-auto rtl:ml-0"></div>
                   </div>
                 </div>
+                
+                <div className="space-y-6">
+                  {/* Director Level */}
+                  <div className="group/department border-l-4 border-gradient-to-b from-m2p-green to-green-400 pl-6 py-4 hover:bg-gradient-to-r hover:from-m2p-pale-green/20 hover:to-transparent rounded-r-2xl transition-all duration-500 hover:shadow-lg hover:translate-x-2 rtl:border-l-0 rtl:border-r-4 rtl:pr-6 rtl:pl-0 rtl:rounded-r-none rtl:rounded-l-2xl rtl:hover:-translate-x-2 rtl:hover:bg-gradient-to-l">
+                    <h4 className="text-xl font-bold text-m2p-green mb-4 group-hover/department:text-green-800 transition-colors duration-300 rtl:text-2xl rtl:font-black rtl:tracking-wide rtl:text-right">{t('organization.structure.director')}</h4>
+                    
+                    {/* Director Office */}
+                    <div className="ml-4 space-y-3 rtl:mr-4 rtl:ml-0 rtl:text-right">
+                      <h5 className="font-semibold text-gray-800 group-hover/department:text-gray-900 transition-colors duration-300 rtl:text-lg rtl:font-bold">{t('organization.structure.directorOffice')}</h5>
+                      <ul className="ml-4 space-y-2 text-gray-600 rtl:mr-4 rtl:ml-0">
+                        <li className="flex items-center group/item hover:text-m2p-green transition-colors duration-300 rtl:flex-row-reverse rtl:text-right">
+                          <div className="w-2 h-2 bg-m2p-green rounded-full mr-3 rtl:mr-0 rtl:ml-3 group-hover/item:scale-125 group-hover/item:bg-green-400 transition-all duration-300"></div>
+                          <span className="rtl:text-base">{t('organization.structure.secretariat')}</span>
+                        </li>
+                        <li className="flex items-center group/item hover:text-m2p-green transition-colors duration-300 rtl:flex-row-reverse rtl:text-right">
+                          <div className="w-2 h-2 bg-m2p-green rounded-full mr-3 rtl:mr-0 rtl:ml-3 group-hover/item:scale-125 group-hover/item:bg-green-400 transition-all duration-300"></div>
+                          <span className="rtl:text-base">{t('organization.structure.liaison')}</span>
+                        </li>
+                        <li className="flex items-center group/item hover:text-m2p-green transition-colors duration-300 rtl:flex-row-reverse rtl:text-right">
+                          <div className="w-2 h-2 bg-m2p-green rounded-full mr-3 rtl:mr-0 rtl:ml-3 group-hover/item:scale-125 group-hover/item:bg-green-400 transition-all duration-300"></div>
+                          <span className="rtl:text-base">{t('organization.structure.driver')}</span>
+                        </li>
+                      </ul>
+                    </div>
+                  </div>
 
-                {/* Administrative & Financial */}
-                <div className="border-l-4 border-m2p-green pl-4">
-                  <h4 className="text-lg font-semibold text-m2p-green mb-3">{t('organization.structure.adminFinance')}</h4>
-                  <ul className="ml-4 space-y-1 text-sm text-gray-600">
-                    <li>• {t('organization.structure.adminFinanceManager')}</li>
-                    <li>• {t('organization.structure.treasurer')}</li>
-                    <li>• {t('organization.structure.accountant')}</li>
-                    <li>• {t('organization.structure.hr')}</li>
-                    <li>• {t('organization.structure.generalMeans')}</li>
-                  </ul>
-                </div>
+                  {/* Administrative & Financial */}
+                  <div className="group/department border-l-4 border-gradient-to-b from-m2p-green to-green-400 pl-6 py-4 hover:bg-gradient-to-r hover:from-m2p-pale-green/20 hover:to-transparent rounded-r-2xl transition-all duration-500 hover:shadow-lg hover:translate-x-2 rtl:border-l-0 rtl:border-r-4 rtl:pr-6 rtl:pl-0 rtl:rounded-r-none rtl:rounded-l-2xl rtl:hover:-translate-x-2 rtl:hover:bg-gradient-to-l">
+                    <h4 className="text-xl font-bold text-m2p-green mb-4 group-hover/department:text-green-800 transition-colors duration-300 rtl:text-2xl rtl:font-black rtl:tracking-wide rtl:text-right">{t('organization.structure.adminFinance')}</h4>
+                    <ul className="ml-4 space-y-2 text-gray-600 rtl:mr-4 rtl:ml-0">
+                      <li className="flex items-center group/item hover:text-m2p-green transition-colors duration-300 rtl:flex-row-reverse rtl:text-right">
+                        <div className="w-2 h-2 bg-m2p-green rounded-full mr-3 rtl:mr-0 rtl:ml-3 group-hover/item:scale-125 group-hover/item:bg-green-400 transition-all duration-300"></div>
+                        <span className="rtl:text-base">{t('organization.structure.adminFinanceManager')}</span>
+                      </li>
+                      <li className="flex items-center group/item hover:text-m2p-green transition-colors duration-300 rtl:flex-row-reverse rtl:text-right">
+                        <div className="w-2 h-2 bg-m2p-green rounded-full mr-3 rtl:mr-0 rtl:ml-3 group-hover/item:scale-125 group-hover/item:bg-green-400 transition-all duration-300"></div>
+                        <span className="rtl:text-base">{t('organization.structure.treasurer')}</span>
+                      </li>
+                      <li className="flex items-center group/item hover:text-m2p-green transition-colors duration-300 rtl:flex-row-reverse rtl:text-right">
+                        <div className="w-2 h-2 bg-m2p-green rounded-full mr-3 rtl:mr-0 rtl:ml-3 group-hover/item:scale-125 group-hover/item:bg-green-400 transition-all duration-300"></div>
+                        <span className="rtl:text-base">{t('organization.structure.accountant')}</span>
+                      </li>
+                      <li className="flex items-center group/item hover:text-m2p-green transition-colors duration-300 rtl:flex-row-reverse rtl:text-right">
+                        <div className="w-2 h-2 bg-m2p-green rounded-full mr-3 rtl:mr-0 rtl:ml-3 group-hover/item:scale-125 group-hover/item:bg-green-400 transition-all duration-300"></div>
+                        <span className="rtl:text-base">{t('organization.structure.hr')}</span>
+                      </li>
+                      <li className="flex items-center group/item hover:text-m2p-green transition-colors duration-300 rtl:flex-row-reverse rtl:text-right">
+                        <div className="w-2 h-2 bg-m2p-green rounded-full mr-3 rtl:mr-0 rtl:ml-3 group-hover/item:scale-125 group-hover/item:bg-green-400 transition-all duration-300"></div>
+                        <span className="rtl:text-base">{t('organization.structure.generalMeans')}</span>
+                      </li>
+                    </ul>
+                  </div>
 
-                {/* Commercial & Marketing */}
-                <div className="border-l-4 border-m2p-green pl-4">
-                  <h4 className="text-lg font-semibold text-m2p-green mb-3">{t('organization.structure.commercialMarketing')}</h4>
-                  <ul className="ml-4 space-y-1 text-sm text-gray-600">
-                    <li>• {t('organization.structure.commercialMarketingManager')}</li>
-                    <li>• {t('organization.structure.commercialCompanies')}</li>
-                    <li>• {t('organization.structure.commercialStations')}</li>
-                  </ul>
-                </div>
+                  {/* Commercial & Marketing */}
+                  <div className="group/department border-l-4 border-gradient-to-b from-m2p-green to-green-400 pl-6 py-4 hover:bg-gradient-to-r hover:from-m2p-pale-green/20 hover:to-transparent rounded-r-2xl transition-all duration-500 hover:shadow-lg hover:translate-x-2 rtl:border-l-0 rtl:border-r-4 rtl:pr-6 rtl:pl-0 rtl:rounded-r-none rtl:rounded-l-2xl rtl:hover:-translate-x-2 rtl:hover:bg-gradient-to-l">
+                    <h4 className="text-xl font-bold text-m2p-green mb-4 group-hover/department:text-green-800 transition-colors duration-300 rtl:text-2xl rtl:font-black rtl:tracking-wide rtl:text-right">{t('organization.structure.commercialMarketing')}</h4>
+                    <ul className="ml-4 space-y-2 text-gray-600 rtl:mr-4 rtl:ml-0">
+                      <li className="flex items-center group/item hover:text-m2p-green transition-colors duration-300 rtl:flex-row-reverse rtl:text-right">
+                        <div className="w-2 h-2 bg-m2p-green rounded-full mr-3 rtl:mr-0 rtl:ml-3 group-hover/item:scale-125 group-hover/item:bg-green-400 transition-all duration-300"></div>
+                        <span className="rtl:text-base">{t('organization.structure.commercialMarketingManager')}</span>
+                      </li>
+                      <li className="flex items-center group/item hover:text-m2p-green transition-colors duration-300 rtl:flex-row-reverse rtl:text-right">
+                        <div className="w-2 h-2 bg-m2p-green rounded-full mr-3 rtl:mr-0 rtl:ml-3 group-hover/item:scale-125 group-hover/item:bg-green-400 transition-all duration-300"></div>
+                        <span className="rtl:text-base">{t('organization.structure.commercialCompanies')}</span>
+                      </li>
+                      <li className="flex items-center group/item hover:text-m2p-green transition-colors duration-300 rtl:flex-row-reverse rtl:text-right">
+                        <div className="w-2 h-2 bg-m2p-green rounded-full mr-3 rtl:mr-0 rtl:ml-3 group-hover/item:scale-125 group-hover/item:bg-green-400 transition-all duration-300"></div>
+                        <span className="rtl:text-base">{t('organization.structure.commercialStations')}</span>
+                      </li>
+                    </ul>
+                  </div>
 
-                {/* Technical */}
-                <div className="border-l-4 border-m2p-green pl-4">
-                  <h4 className="text-lg font-semibold text-m2p-green mb-3">{t('organization.structure.technical')}</h4>
-                </div>
+                  {/* Technical */}
+                  <div className="group/department border-l-4 border-gradient-to-b from-m2p-green to-green-400 pl-6 py-4 hover:bg-gradient-to-r hover:from-m2p-pale-green/20 hover:to-transparent rounded-r-2xl transition-all duration-500 hover:shadow-lg hover:translate-x-2 rtl:border-l-0 rtl:border-r-4 rtl:pr-6 rtl:pl-0 rtl:rounded-r-none rtl:rounded-l-2xl rtl:hover:-translate-x-2 rtl:hover:bg-gradient-to-l">
+                    <h4 className="text-xl font-bold text-m2p-green mb-4 group-hover/department:text-green-800 transition-colors duration-300 rtl:text-2xl rtl:font-black rtl:tracking-wide rtl:text-right">{t('organization.structure.technical')}</h4>
+                  </div>
 
-                {/* Audit & Fiscal */}
-                <div className="border-l-4 border-m2p-green pl-4">
-                  <h4 className="text-lg font-semibold text-m2p-green mb-3">{t('organization.structure.audit')}</h4>
-                </div>
+                  {/* Audit & Fiscal */}
+                  <div className="group/department border-l-4 border-gradient-to-b from-m2p-green to-green-400 pl-6 py-4 hover:bg-gradient-to-r hover:from-m2p-pale-green/20 hover:to-transparent rounded-r-2xl transition-all duration-500 hover:shadow-lg hover:translate-x-2 rtl:border-l-0 rtl:border-r-4 rtl:pr-6 rtl:pl-0 rtl:rounded-r-none rtl:rounded-l-2xl rtl:hover:-translate-x-2 rtl:hover:bg-gradient-to-l">
+                    <h4 className="text-xl font-bold text-m2p-green mb-4 group-hover/department:text-green-800 transition-colors duration-300 rtl:text-2xl rtl:font-black rtl:tracking-wide rtl:text-right">{t('organization.structure.audit')}</h4>
+                  </div>
 
-                <div className="border-l-4 border-m2p-green pl-4">
-                  <h4 className="text-lg font-semibold text-m2p-green mb-3">{t('organization.structure.fiscalAdvisor')}</h4>
+                  <div className="group/department border-l-4 border-gradient-to-b from-m2p-green to-green-400 pl-6 py-4 hover:bg-gradient-to-r hover:from-m2p-pale-green/20 hover:to-transparent rounded-r-2xl transition-all duration-500 hover:shadow-lg hover:translate-x-2 rtl:border-l-0 rtl:border-r-4 rtl:pr-6 rtl:pl-0 rtl:rounded-r-none rtl:rounded-l-2xl rtl:hover:-translate-x-2 rtl:hover:bg-gradient-to-l">
+                    <h4 className="text-xl font-bold text-m2p-green mb-4 group-hover/department:text-green-800 transition-colors duration-300 rtl:text-2xl rtl:font-black rtl:tracking-wide rtl:text-right">{t('organization.structure.fiscalAdvisor')}</h4>
+                  </div>
                 </div>
               </div>
             </div>
 
-            {/* Organization Description */}
-            <div className="space-y-8">
-              <div className="bg-m2p-pale-green p-6 rounded-lg">
-                <h3 className="text-xl font-semibold text-green-900 mb-4">{t('about.objective.title')}</h3>
-                <p className="text-gray-700 leading-relaxed">
-                  {t('about.objective.description')}
+            {/* Company Overview */}
+            {/* <div className="space-y-8">
+              <div className="bg-gradient-to-br from-m2p-green to-m2p-green-dark text-green-900 p-8 rounded-2xl shadow-xl hover:shadow-2xl transition-all duration-500 transform hover:-translate-y-1 group">
+                <div className="flex items-center mb-6">
+                  <div className="w-16 h-16 bg-white/20 backdrop-blur-sm rounded-xl flex items-center justify-center mr-6 group-hover:rotate-12 transition-transform duration-300">
+                    <svg className="w-8 h-8 text-green-900" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4" />
+                    </svg>
+                  </div>
+                  <div>
+                    <h3 className="text-2xl font-bold mb-2">M2P-OIL SA</h3>
+                    <p className="text-green-900/90 text-lg">{t('organization.company.title')}</p>
+                  </div>
+                </div>
+                <p className="text-white/90 leading-relaxed text-lg group-hover:text-white transition-colors duration-300">
+                  {t('organization.company.description')}
                 </p>
               </div>
               
-              <div className="bg-white p-6 rounded-lg shadow-md">
-                <h3 className="text-xl font-semibold text-gray-900 mb-4">{t('about.keyInfo.title')}</h3>
-                <div className="space-y-3">
-                  <div className="flex justify-between items-center py-2 border-b border-gray-200">
-                    <span className="text-gray-600">{t('about.keyInfo.creationDate')}</span>
-                    <span className="font-semibold text-gray-900">{t('about.keyInfo.creationValue')}</span>
+              <div className="bg-white p-8 rounded-2xl shadow-lg hover:shadow-xl transition-all duration-500 transform hover:-translate-y-1 group border border-gray-100">
+                <div className="flex items-center mb-6">
+                  <div className="w-12 h-12 bg-m2p-pale-green rounded-lg flex items-center justify-center mr-4 group-hover:scale-110 transition-transform duration-300">
+                    <svg className="w-6 h-6 text-m2p-green" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M13 7h8m0 0v8m0-8l-8 8-4-4-6 6" />
+                    </svg>
                   </div>
-                  <div className="flex justify-between items-center py-2 border-b border-gray-200">
-                    <span className="text-gray-600">{t('about.keyInfo.startDate')}</span>
-                    <span className="font-semibold text-gray-900">{t('about.keyInfo.startValue')}</span>
-                  </div>
-                  <div className="flex justify-between items-center py-2">
-                    <span className="text-gray-600">{t('about.keyInfo.revenue2024')}</span>
-                    <span className="font-semibold text-gray-900">{t('about.keyInfo.revenueValue')}</span>
-                  </div>
+                  <h3 className="text-xl font-semibold text-gray-900 group-hover:text-m2p-green transition-colors duration-300">{t('organization.vision.title')}</h3>
                 </div>
+                <p className="text-gray-700 leading-relaxed group-hover:text-gray-800 transition-colors duration-300">
+                  {t('organization.vision.description')}
+                </p>
               </div>
-            </div>
+            </div> */}
+          <div className="space-y-8">
+  {/* Brand / Company Card */}
+  <div className="relative overflow-hidden rounded-2xl shadow-xl transition-all duration-500 hover:-translate-y-1 hover:shadow-2xl group">
+    {/* soft pattern highlight */}
+    <div className="pointer-events-none absolute inset-0 bg-gradient-to-br from-[#6BFFAD] to-[#6BFFAD]">
+      <div className="absolute -top-24 -right-24 h-64 w-64 rounded-full bg-white/25 blur-3xl"></div>
+      <div className="absolute -bottom-16 -left-16 h-48 w-48 rounded-full bg-[#FFFF57]/30 blur-2xl"></div>
+    </div>
+
+    <div className="relative z-10 p-8 bg-white/70 backdrop-blur-sm">
+      <div className="flex items-center mb-6">
+        <div className="mr-6 grid h-16 w-16 place-items-center rounded-xl bg-[#6BFFAD] ring-2 ring-[#FFFF57]/50 transition-transform duration-300 group-hover:rotate-6">
+          <svg className="h-8 w-8 text-slate-900" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2}
+              d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4" />
+          </svg>
+        </div>
+        <div>
+          <h3 className="text-2xl font-extrabold tracking-tight text-slate-900">M2P-OIL SA</h3>
+          <p className="mt-1 text-lg text-slate-700">{t('organization.company.title')}</p>
+        </div>
+      </div>
+
+      <p className="text-slate-800/90 leading-relaxed text-lg">
+        {t('organization.company.description')}
+      </p>
+
+      {/* tiny brand accent */}
+      <div className="mt-6 inline-flex items-center gap-2 rounded-full bg-[#FFFF57] px-3 py-1 text-xs font-semibold text-slate-900">
+        <span className="h-1.5 w-1.5 rounded-full bg-slate-900/70"></span>
+        M2P • énergie & fiabilité
+      </div>
+    </div>
+  </div>
+
+  {/* Vision Card */}
+  <div className="rounded-2xl border border-[#6BFFAD] bg-white p-8 shadow-lg transition-all duration-500 hover:-translate-y-1 hover:shadow-xl group">
+    <div className="mb-6 flex items-center">
+      <div className="mr-4 grid h-12 w-12 place-items-center rounded-lg bg-[#6BFFAD]/30 ring-1 ring-[#6BFFAD] transition-transform duration-300 group-hover:scale-110">
+        <svg className="h-6 w-6 text-slate-900" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+          <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2}
+            d="M13 7h8m0 0v8m0-8l-8 8-4-4-6 6" />
+        </svg>
+      </div>
+      <h3 className="text-xl font-semibold text-slate-900">
+        {t('organization.vision.title')}
+      </h3>
+    </div>
+
+    <p className="leading-relaxed text-slate-700">
+      {t('organization.vision.description')}
+    </p>
+
+    {/* subtle bottom accent line */}
+    <div className="mt-6 h-1 w-24 rounded-full bg-gradient-to-r from-[#6BFFAD] via-[#6BFFAD] to-[#FFFF57]/80"></div>
+  </div>
+</div>
+
           </div>
         </div>
       </section>
@@ -411,7 +583,7 @@ export default async function Home({ params }: HomeProps) {
                   alt={t('services.storage.alt')}
                   fill
                   className="object-cover transition-transform duration-700 group-hover:scale-110 will-change-transform"
-                />
+                /> 
                 <div className="absolute inset-0 bg-gradient-to-t from-black/50 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
                 <div className="absolute top-4 right-4">
                   <div className="bg-m2p-green text-white px-3 py-1 rounded-full text-sm font-semibold animate-pulse-slow">
@@ -420,7 +592,7 @@ export default async function Home({ params }: HomeProps) {
                 </div>
               </div>
               <div className="p-6 lg:p-8">
-                <div className="flex items-center mb-4">
+                <div className="flex items-center mb-4 rtl:gap-2">
                   <div className="w-12 h-12 bg-m2p-pale-green rounded-lg flex items-center justify-center mr-4 group-hover:rotate-12 transition-transform duration-300">
                     <svg className="w-6 h-6 text-m2p-green" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4" />
@@ -429,18 +601,18 @@ export default async function Home({ params }: HomeProps) {
                   <h3 className="text-2xl font-bold text-gray-900 group-hover:text-m2p-green transition-colors duration-300">{t('services.storage.title')}</h3>
                 </div>
                 <p className="text-gray-700 mb-6 leading-relaxed group-hover:text-gray-800 transition-colors duration-300">
-                  {t('services.storage.description')}
+                  {t('services.storage.description')} 
                 </p>
-                <div className="space-y-3">
-                  <div className="flex items-center text-gray-600 group-hover:text-gray-700 transition-colors duration-300">
+                <div className="space-y-3 ">
+                  <div className="flex items-center text-gray-600 group-hover:text-gray-700 transition-colors duration-300 rtl:gap-2">
                     <div className="w-2 h-2 bg-m2p-green rounded-full mr-3 group-hover:scale-125 transition-transform duration-300"></div>
                     <span className="text-sm">{t('services.storage.features.1')}</span>
                   </div>
-                  <div className="flex items-center text-gray-600 group-hover:text-gray-700 transition-colors duration-300">
+                  <div className="flex items-center text-gray-600 group-hover:text-gray-700 transition-colors duration-300 rtl:gap-2">
                     <div className="w-2 h-2 bg-m2p-green rounded-full mr-3 group-hover:scale-125 transition-transform duration-300"></div>
                     <span className="text-sm">{t('services.storage.features.2')}</span>
                   </div>
-                  <div className="flex items-center text-gray-600 group-hover:text-gray-700 transition-colors duration-300">
+                  <div className="flex items-center text-gray-600 group-hover:text-gray-700 transition-colors duration-300 rtl:gap-2">
                     <div className="w-2 h-2 bg-m2p-green rounded-full mr-3 group-hover:scale-125 transition-transform duration-300"></div>
                     <span className="text-sm">{t('services.storage.features.3')}</span>
                   </div>
@@ -504,7 +676,7 @@ export default async function Home({ params }: HomeProps) {
             </div>
 
             {/* Transport Service */}
-            <div className="group bg-white rounded-2xl shadow-lg overflow-hidden hover:shadow-2xl transition-all duration-500 transform hover:-translate-y-2 animate-fade-in-up animation-delay-400 lg:col-span-1 md:col-span-2 lg:col-span-1 will-change-transform mobile-optimized desktop-enhanced card-hover">
+            <div className="group bg-white rounded-2xl shadow-lg overflow-hidden hover:shadow-2xl transition-all duration-500 transform hover:-translate-y-2 animate-fade-in-up animation-delay-400 lg:col-span-1 md:col-span-2 will-change-transform mobile-optimized desktop-enhanced card-hover">
               <div className="relative h-72 md:h-80 lg:h-72 xl:h-80 overflow-hidden">
                 <Image
                   src="/images/transport.png"
