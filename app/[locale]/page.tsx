@@ -25,10 +25,9 @@ export default async function Home({ params }: HomeProps) {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="flex justify-between items-center h-16">
             <div className="flex items-center">
-              <h1 className="text-2xl font-bold text-m2p-green">M2P-OIL SA</h1>
+              <Image src="/images/logo.png" alt="M2P-OIL SA" width={40} height={50} className="h-12 w-auto" />
             </div>
             
-            {/* Desktop Menu */}
             <div className="hidden md:block">
               <div className="ml-10 flex items-baseline space-x-4">
                 <a href="#about" className="text-gray-700 hover:text-m2p-green px-3 py-2 rounded-md text-sm font-medium transition duration-300">
@@ -865,7 +864,10 @@ export default async function Home({ params }: HomeProps) {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="grid md:grid-cols-3 gap-8">
             <div>
-              <h3 className="text-xl font-bold mb-4">M2P-OIL SA</h3>
+              <div className="flex items-center mb-4">
+                <Image src="/images/logo.png" alt="M2P-OIL SA" width={100} height={100} className="h-16 w-auto mr-4" />
+                <h3 className="text-xl font-bold">M2P-OIL SA</h3>
+              </div>
               <p className="text-gray-400">
                 {t('footer.description')}
               </p>
